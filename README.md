@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+Book Finder App
+Description
+A React-based web application that allows users to search for books by title and optionally filter by author using the Open Library API. The app features a responsive, accessible UI styled with Tailwind CSS, detailed book information modals, error handling, and loading states.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Features
+Search books by title.
 
-## Available Scripts
+Filter results by author name.
 
-In the project directory, you can run:
+View detailed book info in modals.
 
-### `npm start`
+Responsive UI for desktop and mobile.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Graceful error and loading handling.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Automated tests with Jest and React Testing Library.
 
-### `npm test`
+Technologies
+React
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Tailwind CSS
 
-### `npm run build`
+Open Library API
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Jest & React Testing Library
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Installation & Setup
+Clone the repository:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+bash
+git clone https://github.com/BandariSridhar27/book-finder-app.git
+cd book-finder-app
+Install dependencies:
 
-### `npm run eject`
+bash
+npm install
+Run the application locally:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+bash
+npm start
+Run tests:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+bash
+npm test
+Usage
+Enter a book title to search.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Optionally enter an author name to filter.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Click on any listed book to see more details.
 
-## Learn More
+Close modals by clicking outside or pressing ESC.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Deployment
+The app is deployed and accessible at:
+https://book-finder-pn1nr4pdw-bandarisridhar27s-projects.vercel.app
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Contributing
+This is a personal project for a coding challenge. Contributions are welcome via pull requests.
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+License
+This project is licensed under the MIT License.
